@@ -4,7 +4,7 @@ import AdminLayout from "../common/AdminLayout"
 import DataTable from "../common/DataTable"
 import { getAdminBookings, updateBooking } from "../services/api"
 
-const BACKEND = "https://venubookingbackend.onrender.com"
+const BACKEND = "https://venue-booking-backend-a79i.onrender.com"
 
 export default function ManageBookings({ setIsAuthenticated, adminName }) {
   const [items, setItems] = useState([])

@@ -12,7 +12,7 @@ import {
   getAdminVenueTypes,
 } from "../services/api";
 
-const BACKEND = "https://venubookingbackend.onrender.com";
+const BACKEND = "https://venue-booking-backend-a79i.onrender.com";
 
 export default function ManageVenues({ setIsAuthenticated, adminName }) {
   const [items, setItems] = useState([]);

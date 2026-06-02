@@ -3,7 +3,7 @@ import { toast } from "react-toastify";
 import AdminLayout from "../common/AdminLayout";
 import DataTable from "../common/DataTable";
 import { getAdminUsers, updateUserStatus } from "../services/api";
-const BACKEND = "https://venubookingbackend.onrender.com";
+const BACKEND = "https://venue-booking-backend-a79i.onrender.com";
 export default function ManageUsers({ setIsAuthenticated, adminName }) {
   const [items, setItems] = useState([]);
   const [loading, setLoading] = useState(true);
